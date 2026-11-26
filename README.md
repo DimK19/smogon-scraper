@@ -10,3 +10,6 @@ Python 3, with the additional modules:
  - Matplotlib
 
 (use `pip3 install <module_name>`)
+
+#### 🤖 Acknowledgements
+Assistance provided by Claude Opus 5.5 (`claude-opus-5-5`), by Anthropic, via Claude Code.
